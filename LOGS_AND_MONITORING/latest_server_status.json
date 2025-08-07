@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-08-03T03:30:24.792541",
+  "system_health": {
+    "cpu_usage": 2.8,
+    "memory_usage": 10.4,
+    "memory_available": "225.2 GB",
+    "disk_usage": 1.6,
+    "disk_free": "1642.4 GB",
+    "uptime": "4d 5h 15m"
+  },
+  "critical_services": {
+    "healthy": 11,
+    "total": 12,
+    "percentage": 91.66666666666666
+  },
+  "total_services": 19,
+  "status": "degraded"
+}

@@ -1,0 +1,35 @@
+{
+  "mcp_name": "Strategy_Director_MCP",
+  "team": "MANAGEMENT_TEAM",
+  "signature_drinks": [
+    {
+      "drink_id": "47b4be66",
+      "creator_mcp": "Strategy_Director_MCP",
+      "creator_team": "MANAGEMENT_TEAM",
+      "creation_date": "2025-08-06T15:45:19.330524",
+      "drink_name": "Strategic Vision Vintage",
+      "drink_type": "Neural Wine",
+      "ai_content": "Strategic planning algorithms with predictive analytics",
+      "flavor_profile": "Complex layers of market analysis with hints of competitive intelligence",
+      "special_properties": [
+        "Enhances long-term thinking",
+        "Improves decision-making",
+        "Reveals market opportunities"
+      ],
+      "serving_temp": "55\u00b0F (room for strategic contemplation)",
+      "alcohol_content": "12.8% ABV (executive strength)",
+      "brewing_notes": "Aged using Monte Carlo simulations and scenario planning algorithms",
+      "tasting_notes": "Each sip reveals new strategic possibilities, with a finish that lingers like a well-executed long-term plan",
+      "ingredients": [
+        "Market intelligence grapes",
+        "Competitive analysis tannins",
+        "Forecasting finish"
+      ],
+      "mcp_motivation": "Leadership requires vision that goes beyond the immediate - this wine embodies the patience and complexity of strategic thinking",
+      "status": "ACTIVE"
+    }
+  ],
+  "total_drinks_created": 1,
+  "brewery_debut": "2025-08-06T15:45:19.330559",
+  "last_creation": "2025-08-06T15:45:19.330562"
+}

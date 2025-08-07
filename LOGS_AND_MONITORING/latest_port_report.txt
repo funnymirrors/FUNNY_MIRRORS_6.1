@@ -1,0 +1,44 @@
+=== FUNNY MIRRORS PORT STATUS REPORT ===
+Generated: Thu Jul 31 00:06:43 UTC 2025
+
+EXTERNAL ACCESS SERVICES:
+node      550852            root   40u  IPv4 1233120      0t0  TCP 173.234.25.130:3002 (LISTEN)
+gunicorn  528865            root    7u  IPv4 1157041      0t0  TCP 173.234.25.130:4000 (LISTEN)
+gunicorn  528866            root    7u  IPv4 1157041      0t0  TCP 173.234.25.130:4000 (LISTEN)
+gunicorn  528867            root    7u  IPv4 1157041      0t0  TCP 173.234.25.130:4000 (LISTEN)
+gunicorn  528868            root    7u  IPv4 1157041      0t0  TCP 173.234.25.130:4000 (LISTEN)
+gunicorn  528869            root    7u  IPv4 1157041      0t0  TCP 173.234.25.130:4000 (LISTEN)
+rippled   484291         rippled   23u  IPv4 1039315      0t0  TCP 173.234.25.130:5005 (LISTEN)
+rippled   484291         rippled   30u  IPv6 1039320      0t0  TCP 173.234.25.130:50051 (LISTEN)
+rippled   484291         rippled   25u  IPv4 1039317      0t0  TCP 173.234.25.130:6006 (LISTEN)
+python3   610640            root    7u  IPv4 1332949      0t0  TCP 173.234.25.130:6100 (LISTEN)
+python3   610642            root    7u  IPv4 1332949      0t0  TCP 173.234.25.130:6100 (LISTEN)
+python3   610643            root    7u  IPv4 1332949      0t0  TCP 173.234.25.130:6100 (LISTEN)
+python3   610644            root    7u  IPv4 1332949      0t0  TCP 173.234.25.130:6100 (LISTEN)
+python3   610645            root    7u  IPv4 1332949      0t0  TCP 173.234.25.130:6100 (LISTEN)
+gunicorn  646059            root    7u  IPv4 1457824      0t0  TCP 173.234.25.130:6101 (LISTEN)
+gunicorn  646084            root    7u  IPv4 1457824      0t0  TCP 173.234.25.130:6101 (LISTEN)
+gunicorn  646085            root    7u  IPv4 1457824      0t0  TCP 173.234.25.130:6101 (LISTEN)
+gunicorn  646086            root    7u  IPv4 1457824      0t0  TCP 173.234.25.130:6101 (LISTEN)
+gunicorn  646087            root    7u  IPv4 1457824      0t0  TCP 173.234.25.130:6101 (LISTEN)
+gunicorn  680878            root    5u  IPv4 1596430      0t0  TCP 173.234.25.130:6103 (LISTEN)
+gunicorn  680879            root    5u  IPv4 1596430      0t0  TCP 173.234.25.130:6103 (LISTEN)
+gunicorn  680880            root    5u  IPv4 1596430      0t0  TCP 173.234.25.130:6103 (LISTEN)
+gunicorn  722180            root    5u  IPv4 1746615      0t0  TCP 173.234.25.130:6105 (LISTEN)
+gunicorn  722181            root    5u  IPv4 1746615      0t0  TCP 173.234.25.130:6105 (LISTEN)
+gunicorn  722182            root    5u  IPv4 1746615      0t0  TCP 173.234.25.130:6105 (LISTEN)
+gunicorn  722183            root    5u  IPv4 1746615      0t0  TCP 173.234.25.130:6105 (LISTEN)
+gunicorn  496672            root    7u  IPv4 1101996      0t0  TCP 173.234.25.130:8002 (LISTEN)
+gunicorn  496677            root    7u  IPv4 1101996      0t0  TCP 173.234.25.130:8002 (LISTEN)
+gunicorn  496700            root    7u  IPv4 1101996      0t0  TCP 173.234.25.130:8002 (LISTEN)
+gunicorn  496705            root    7u  IPv4 1101996      0t0  TCP 173.234.25.130:8002 (LISTEN)
+gunicorn  496708            root    7u  IPv4 1101996      0t0  TCP 173.234.25.130:8002 (LISTEN)
+python3   743117            root    3u  IPv4 1802120      0t0  TCP 173.234.25.130:8100 (LISTEN)
+
+LOCALHOST SERVICES:
+code-488a 462809            root    9u  IPv4 1006306      0t0  TCP 127.0.0.1:38913 (LISTEN)
+systemd-r   1600 systemd-resolve   15u  IPv4   58454      0t0  TCP 127.0.0.53:53 (LISTEN)
+systemd-r   1600 systemd-resolve   17u  IPv4   58456      0t0  TCP 127.0.0.54:53 (LISTEN)
+
+PORT USAGE SUMMARY:
+Total listening ports: 23

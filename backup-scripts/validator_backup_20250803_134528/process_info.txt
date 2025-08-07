@@ -1,0 +1,1 @@
+rippled   484291  124  8.7 27386944 23057820 ?   Ssl  Jul30 6739:30 /opt/ripple/bin/rippled --net --silent --conf /etc/opt/ripple/rippled.cfg
