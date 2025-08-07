@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Funny Mirrors 5.0 - Enterprise Crypto Services</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .service-icon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+        
+        .service-title {
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .service-description {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        
+        .service-price {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 20px;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: opacity 0.3s ease;
+            width: 100%;
+        }
+        
+        .btn:hover {
+            opacity: 0.9;
+        }
+        
+        .form-container {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 1em;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .response {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            display: none;
+        }
+        
+        .response.success {
+            background: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        
+        .response.error {
+            background: #f8d7da;
+            color: #721c24;
+            border: 1px solid #f5c6cb;
+        }
+        
+        .analytics-dashboard {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Funny Mirrors 5.0</h1>
+            <p>Enterprise XRPL Crypto Services - Powered by Elite Validator</p>
+            <p><strong>99.59% Agreement • Live Mainnet Only • Zero Demo Data</strong></p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔐</div>
+                <div class="service-title">XRPL Wallet Creation</div>
+                <div class="service-description">Real XRPL wallets on mainnet. Customer owns keys. QR codes included.</div>
+                <div class="service-price">1 XRP ($2.50)</div>
+                <button class="btn" onclick="showForm('wallet')">Create Wallet</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <div class="service-title">NFT Collection</div>
+                <div class="service-description">Complete NFT collection setup with royalties and marketplace integration.</div>
+                <div class="service-price">5 XRP ($12.50)</div>
+                <button class="btn" onclick="showForm('collection')">Create Collection</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🖼️</div>
+                <div class="service-title">NFT Minting</div>
+                <div class="service-description">Mint individual NFTs with metadata, images, and blockchain verification.</div>
+                <div class="service-price">2 XRP ($5.00)</div>
+                <button class="btn" onclick="showForm('nft')">Mint NFT</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🪙</div>
+                <div class="service-title">Custom Tokens</div>
+                <div class="service-description">Create and deploy custom tokens on XRPL with full management tools.</div>
+                <div class="service-price">10 XRP ($25.00)</div>
+                <button class="btn" onclick="showForm('token')">Create Token</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">🔒</div>
+                <div class="service-title">Escrow Services</div>
+                <div class="service-description">Secure escrow with time/condition-based release mechanisms.</div>
+                <div class="service-price">1% + 0.5 XRP</div>
+                <button class="btn" onclick="showForm('escrow')">Setup Escrow</button>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-icon">💳</div>
+                <div class="service-title">Payment Processing</div>
+                <div class="service-description">Enterprise payment processing with real-time blockchain verification.</div>
+                <div class="service-price">0.1 XRP per tx</div>
+                <button class="btn" onclick="showForm('payment')">Process Payment</button>
+            </div>
+        </div>
+        
+        <!-- Wallet Creation Form -->
+        <div id="wallet-form" class="form-container" style="display: none;">
+            <h2>🔐 Create XRPL Wallet</h2>
+            <form onsubmit="createWallet(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Customer Name:</label>
+                    <input type="text" name="name" required>
+                </div>
+                <button type="submit" class="btn">Create Wallet (1 XRP)</button>
+            </form>
+            <div id="wallet-response" class="response"></div>
+        </div>
+        
+        <!-- NFT Collection Form -->
+        <div id="collection-form" class="form-container" style="display: none;">
+            <h2>🎨 Create NFT Collection</h2>
+            <form onsubmit="createCollection(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Collection Name:</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Symbol:</label>
+                    <input type="text" name="symbol" required maxlength="10">
+                </div>
+                <div class="form-group">
+                    <label>Description:</label>
+                    <textarea name="description" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Royalty Percentage:</label>
+                    <input type="number" name="royalty" min="0" max="20" step="0.1" value="5">
+                </div>
+                <button type="submit" class="btn">Create Collection (5 XRP)</button>
+            </form>
+            <div id="collection-response" class="response"></div>
+        </div>
+        
+        <!-- NFT Minting Form -->
+        <div id="nft-form" class="form-container" style="display: none;">
+            <h2>🖼️ Mint NFT</h2>
+            <form onsubmit="mintNFT(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Collection ID:</label>
+                    <input type="text" name="collection_id" required>
+                </div>
+                <div class="form-group">
+                    <label>NFT Name:</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Description:</label>
+                    <textarea name="description" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Image URL:</label>
+                    <input type="url" name="image_url" required>
+                </div>
+                <button type="submit" class="btn">Mint NFT (2 XRP)</button>
+            </form>
+            <div id="nft-response" class="response"></div>
+        </div>
+        
+        <!-- Token Creation Form -->
+        <div id="token-form" class="form-container" style="display: none;">
+            <h2>🪙 Create Custom Token</h2>
+            <form onsubmit="createToken(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Token Symbol:</label>
+                    <input type="text" name="symbol" required maxlength="10">
+                </div>
+                <div class="form-group">
+                    <label>Token Name:</label>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label>Total Supply:</label>
+                    <input type="number" name="total_supply" required min="1">
+                </div>
+                <div class="form-group">
+                    <label>Description:</label>
+                    <textarea name="description" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Website URL:</label>
+                    <input type="url" name="website">
+                </div>
+                <button type="submit" class="btn">Create Token (10 XRP)</button>
+            </form>
+            <div id="token-response" class="response"></div>
+        </div>
+        
+        <!-- Escrow Form -->
+        <div id="escrow-form" class="form-container" style="display: none;">
+            <h2>🔒 Setup Escrow Service</h2>
+            <form onsubmit="createEscrow(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Escrow Type:</label>
+                    <select name="escrow_type" required>
+                        <option value="time_based">Time-Based Release</option>
+                        <option value="condition_based">Condition-Based Release</option>
+                        <option value="multi_party">Multi-Party Escrow</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Amount (XRP):</label>
+                    <input type="number" name="amount_xrp" required min="1" step="0.000001">
+                </div>
+                <div class="form-group">
+                    <label>Recipient Wallet:</label>
+                    <input type="text" name="to_wallet" required>
+                </div>
+                <div class="form-group">
+                    <label>Release Hours:</label>
+                    <input type="number" name="release_hours" value="24" min="1">
+                </div>
+                <button type="submit" class="btn">Setup Escrow (1% + 0.5 XRP)</button>
+            </form>
+            <div id="escrow-response" class="response"></div>
+        </div>
+        
+        <!-- Payment Form -->
+        <div id="payment-form" class="form-container" style="display: none;">
+            <h2>💳 Process Payment</h2>
+            <form onsubmit="processPayment(event)">
+                <div class="form-group">
+                    <label>Customer Email:</label>
+                    <input type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label>Service Type:</label>
+                    <select name="service_type" required>
+                        <option value="wallet_creation">Wallet Creation</option>
+                        <option value="nft_collection">NFT Collection</option>
+                        <option value="nft_mint">NFT Minting</option>
+                        <option value="token_creation">Token Creation</option>
+                        <option value="escrow_service">Escrow Service</option>
+                        <option value="custom_service">Custom Service</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Amount (XRP):</label>
+                    <input type="number" name="amount_xrp" required min="0.000001" step="0.000001">
+                </div>
+                <div class="form-group">
+                    <label>From Wallet:</label>
+                    <input type="text" name="from_wallet" required>
+                </div>
+                <button type="submit" class="btn">Process Payment</button>
+            </form>
+            <div id="payment-response" class="response"></div>
+        </div>
+        
+        <!-- Analytics Dashboard -->
+        <div class="analytics-dashboard">
+            <h2>📊 Revenue Analytics</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" id="total-customers">0</div>
+                    <div class="stat-label">Total Customers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="total-revenue">0 XRP</div>
+                    <div class="stat-label">Total Revenue</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="avg-transaction">0 XRP</div>
+                    <div class="stat-label">Avg Transaction</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="monthly-revenue">0 XRP</div>
+                    <div class="stat-label">This Month</div>
+                </div>
+            </div>
+            <button class="btn" onclick="loadAnalytics()">Refresh Analytics</button>
+        </div>
+    </div>
+    
+    <script>
+        function showForm(formType) {
+            // Hide all forms
+            const forms = ['wallet-form', 'collection-form', 'nft-form', 'token-form', 'escrow-form', 'payment-form'];
+            forms.forEach(form => {
+                document.getElementById(form).style.display = 'none';
+            });
+            
+            // Show selected form
+            document.getElementById(formType + '-form').style.display = 'block';
+            
+            // Scroll to form
+            document.getElementById(formType + '-form').scrollIntoView({ behavior: 'smooth' });
+        }
+        
+        function showResponse(elementId, message, isSuccess) {
+            const response = document.getElementById(elementId);
+            response.innerHTML = message;
+            response.className = 'response ' + (isSuccess ? 'success' : 'error');
+            response.style.display = 'block';
+        }
+        
+        async function createWallet(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/wallet/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('wallet-response', 
+                        `✅ Wallet created successfully!<br>
+                        Address: ${result.wallet_address}<br>
+                        Wallet ID: ${result.wallet_id}<br>
+                        Fee: ${result.service_fee}`, true);
+                } else {
+                    showResponse('wallet-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('wallet-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function createCollection(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/nft/collection', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('collection-response', 
+                        `✅ Collection created successfully!<br>
+                        Collection ID: ${result.collection_id}<br>
+                        Name: ${result.name}<br>
+                        Symbol: ${result.symbol}<br>
+                        Fee: ${result.service_fee}`, true);
+                } else {
+                    showResponse('collection-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('collection-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function mintNFT(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/nft/mint', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('nft-response', 
+                        `✅ NFT minted successfully!<br>
+                        NFT ID: ${result.nft_id}<br>
+                        Token ID: ${result.token_id}<br>
+                        Name: ${result.name}<br>
+                        Fee: ${result.service_fee}`, true);
+                } else {
+                    showResponse('nft-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('nft-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function createToken(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/token/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('token-response', 
+                        `✅ Token created successfully!<br>
+                        Token ID: ${result.token_id}<br>
+                        Symbol: ${result.symbol}<br>
+                        Name: ${result.name}<br>
+                        Supply: ${result.total_supply}<br>
+                        Fee: ${result.service_fee}`, true);
+                } else {
+                    showResponse('token-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('token-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function createEscrow(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/escrow/create', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('escrow-response', 
+                        `✅ Escrow created successfully!<br>
+                        Escrow ID: ${result.escrow_id}<br>
+                        Amount: ${result.amount_xrp} XRP<br>
+                        Release Time: ${result.release_time}<br>
+                        Fee: ${result.service_fee}`, true);
+                } else {
+                    showResponse('escrow-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('escrow-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function processPayment(event) {
+            event.preventDefault();
+            const formData = new FormData(event.target);
+            const data = Object.fromEntries(formData);
+            
+            try {
+                const response = await fetch('/api/payment/process', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(data)
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    showResponse('payment-response', 
+                        `✅ Payment processed successfully!<br>
+                        Payment ID: ${result.payment_id}<br>
+                        Amount: ${result.amount_xrp} XRP<br>
+                        Service: ${result.service_type}`, true);
+                } else {
+                    showResponse('payment-response', `❌ Error: ${result.error}`, false);
+                }
+            } catch (error) {
+                showResponse('payment-response', `❌ Network error: ${error.message}`, false);
+            }
+        }
+        
+        async function loadAnalytics() {
+            try {
+                const response = await fetch('/analytics');
+                const analytics = await response.json();
+                
+                document.getElementById('total-customers').textContent = analytics.total_customers || 0;
+                document.getElementById('total-revenue').textContent = (analytics.total_revenue || 0) + ' XRP';
+                document.getElementById('avg-transaction').textContent = (analytics.avg_transaction || 0).toFixed(2) + ' XRP';
+                
+                // Calculate monthly revenue
+                const monthlyRevenue = analytics.daily_revenue?.reduce((sum, day) => sum + day[1], 0) || 0;
+                document.getElementById('monthly-revenue').textContent = monthlyRevenue.toFixed(2) + ' XRP';
+                
+            } catch (error) {
+                console.error('Analytics load error:', error);
+            }
+        }
+        
+        // Load analytics on page load
+        loadAnalytics();
+    </script>
+</body>
+</html>

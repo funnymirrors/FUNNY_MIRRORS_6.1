@@ -1,0 +1,46 @@
+{
+  "timestamp": "2025-07-31T00:06:21.844102",
+  "external_access_services": {
+    "ai_brewery_main_api": {
+      "port": 6102,
+      "binding": "0.0.0.0:6102",
+      "service": "AI Brewery Production API",
+      "status": "properly_configured"
+    },
+    "xrpl_validator_analytics": {
+      "port": 6100,
+      "binding": "173.234.25.130:6100",
+      "service": "XRPL Validator Analytics",
+      "status": "properly_configured"
+    },
+    "enterprise_dashboard": {
+      "port": 6105,
+      "binding": "173.234.25.130:6105",
+      "service": "Enterprise Dashboard",
+      "status": "properly_configured"
+    }
+  },
+  "localhost_only_services": {
+    "vscode_server": {
+      "port": 38913,
+      "binding": "127.0.0.1:38913",
+      "reason": "Internal VS Code communication - secure"
+    },
+    "dns_resolver_53": {
+      "port": 53,
+      "binding": "127.0.0.53:53",
+      "reason": "System DNS resolver - security requirement"
+    },
+    "dns_resolver_54": {
+      "port": 53,
+      "binding": "127.0.0.54:53",
+      "reason": "System DNS resolver backup - security requirement"
+    }
+  },
+  "recommendations": [
+    "PostgreSQL configured for external access with proper authentication",
+    "All AI Brewery APIs properly bound to external interfaces",
+    "System services (DNS) kept on localhost for security",
+    "VS Code server maintained on localhost for security"
+  ]
+}

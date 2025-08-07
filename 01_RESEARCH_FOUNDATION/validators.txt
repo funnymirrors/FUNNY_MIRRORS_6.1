@@ -1,0 +1,126 @@
+# FUNNY MIRRORS 5.0 - Elite Validator List Configuration
+# Validators.txt for XRPL Mainnet
+# Target: 99.59% Agreement Performance
+# Generated: January 21, 2025
+
+#===============================================================================
+# VALIDATOR LIST SITES
+#===============================================================================
+
+# Official XRPL Foundation validator list sources
+[validator_list_sites]
+https://vl.ripple.com
+https://unl.xrplf.org
+
+#===============================================================================
+# VALIDATOR LIST PUBLISHER KEYS
+#===============================================================================
+
+# Trusted publisher keys for validator list verification
+[validator_list_keys]
+# Ripple validator list publisher (vl.ripple.com)
+ED2677ABFFD1B33AC6FBC3062B71F1E8397C1505E1C42C64D11AD1B28FF73F4734
+
+# XRPL Foundation validator list publisher (unl.xrplf.org)
+ED42AEC58B701EEBB77356FFFEC26F83C1F0407263530F068C7C73D392C7E06FD1
+
+#===============================================================================
+# VALIDATOR LIST THRESHOLD
+#===============================================================================
+
+# Minimum number of validator list publishers that must agree
+# Setting to 1 for high availability (both publishers typically agree)
+[validator_list_threshold]
+1
+
+#===============================================================================
+# STATIC VALIDATOR KEYS (BACKUP CONFIGURATION)
+#===============================================================================
+
+# Note: For production mainnet, rely on dynamic validator lists above
+# Static validator configuration is provided as backup reference
+# These are example high-performance validators from the network
+
+[validators]
+# Core XRPL validators with excellent performance records
+# These would be automatically included via validator list sites above
+
+# Ripple validators (examples - actual list fetched dynamically)
+# nHUon2tpyJEHHYGmxqeGu37cvPYHzrMtUNQFVdCgGNvEkjmCpTqK
+# nHBidG3pZK11zQD6kpNDoAhDxH6WLGui6ZxSbUx7LSqLHsgzMPec
+
+# Independent validators (examples - actual list fetched dynamically)  
+# nHUFE9prPXPrHcG3SkwP1UzAQbSphqyQkQK9ATXLZsfkezhhda3p
+# nHULqGBkJtWeNFjhTzYeAsHA3qKKS7HoBh8CV3BAGTGMZuepEhWC
+
+#===============================================================================
+# VALIDATOR KEYS FOR REFERENCE
+#===============================================================================
+
+# Elite validators with 99%+ agreement rates (examples)
+[validator_keys]
+# These are fetched automatically from validator_list_sites
+# Maintained here for reference and emergency fallback
+
+# High-performance validators typically included in UNL:
+# nHUon2tpyJEHHYGmxqeGu37cvPYHzrMtUNQFVdCgGNvEkjmCpTqK
+# nHBidG3pZK11zQD6kpNDoAhDxH6WLGui6ZxSbUx7LSqLHsgzMPec
+# nHUFE9prPXPrHcG3SkwP1UzAQbSphqyQkQK9ATXLZsfkezhhda3p
+# nHULqGBkJtWeNFjhTzYeAsHA3qKKS7HoBh8CV3BAGTGMZuepEhWC
+# nHUFzgzJDXIqWABGFGmSDwsJtN4fmRJX5AdHgJJB6d6yWywx1pFj
+
+#===============================================================================
+# TEST NETWORK CONFIGURATION (DISABLED)
+#===============================================================================
+
+# For testnet/devnet, use these settings instead:
+# [validator_list_sites]
+# https://vl.altnet.rippletest.net
+
+# [validator_list_keys] 
+# ED264807102805220DA0F312E71FC2C69E1552C9C5790F6C25E3729DEB573D5860
+
+#===============================================================================
+# CONFIGURATION NOTES
+#===============================================================================
+
+# 1. Dynamic Validator Lists:
+#    - Validator lists are automatically fetched from trusted sites
+#    - Lists are cryptographically signed by trusted publishers
+#    - Automatic updates ensure network consensus participation
+
+# 2. Validator Selection Criteria:
+#    - Agreement rate > 99.5%
+#    - Network uptime > 99.9%
+#    - Geographic and organizational diversity
+#    - Known operators with good track records
+
+# 3. Security Considerations:
+#    - Only trust official XRPL Foundation publisher keys
+#    - Verify validator list signatures before accepting
+#    - Monitor validator performance metrics continuously
+
+# 4. Performance Optimization:
+#    - Threshold set to 1 for maximum availability
+#    - Multiple publisher sources for redundancy
+#    - Fallback to static validator list if needed
+
+#===============================================================================
+# MONITORING CONFIGURATION
+#===============================================================================
+
+# Validator performance should be monitored for:
+# - Agreement rates (target: 99.59%)
+# - Validation timing consistency
+# - Network connectivity stability
+# - Ledger validation participation
+
+#===============================================================================
+# END OF CONFIGURATION
+#===============================================================================
+
+# Configuration Version: FUNNY_MIRRORS_5.0
+# Last Updated: January 21, 2025
+# Target Performance: 99.59% Agreement
+# Network: XRPL Mainnet
+# Validator ID: n94G5WjPmqto4LLpkDwHjnEHtJfWmqeuF2v8yoPmF2Rcvoz7Cbav

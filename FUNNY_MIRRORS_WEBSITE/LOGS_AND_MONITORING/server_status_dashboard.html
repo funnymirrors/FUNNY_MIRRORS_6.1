@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Funny Mirrors Server Status Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .status-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .status-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .status-card h3 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+        
+        .metric {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .metric:last-child {
+            border-bottom: none;
+        }
+        
+        .service-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .service-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 12px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 8px;
+            transition: all 0.3s ease;
+        }
+        
+        .service-item:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateX(5px);
+        }
+        
+        .service-name {
+            font-weight: 600;
+        }
+        
+        .service-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .status-indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        
+        .status-running {
+            background: #4CAF50;
+            box-shadow: 0 0 10px #4CAF50;
+        }
+        
+        .status-stopped {
+            background: #f44336;
+            box-shadow: 0 0 10px #f44336;
+        }
+        
+        .health-score {
+            text-align: center;
+            font-size: 3em;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+        
+        .health-excellent { color: #4CAF50; }
+        .health-good { color: #FFC107; }
+        .health-warning { color: #FF9800; }
+        .health-critical { color: #f44336; }
+        
+        .refresh-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin: 20px auto;
+            display: block;
+        }
+        
+        .refresh-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .timestamp {
+            text-align: center;
+            opacity: 0.8;
+            margin-top: 20px;
+        }
+        
+        .additional-services {
+            max-height: 300px;
+            overflow-y: auto;
+        }
+        
+        .additional-services::-webkit-scrollbar {
+            width: 8px;
+        }
+        
+        .additional-services::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        
+        .additional-services::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚀 Funny Mirrors Server Status Dashboard</h1>
+            <p>Real-time server health monitoring and service status</p>
+        </div>
+
+        <div class="status-grid">
+            <div class="status-card">
+                <h3>💻 System Health</h3>
+                <div class="metric">
+                    <span>CPU Usage:</span>
+                    <span id="cpu-usage">Loading...</span>
+                </div>
+                <div class="metric">
+                    <span>Memory Usage:</span>
+                    <span id="memory-usage">Loading...</span>
+                </div>
+                <div class="metric">
+                    <span>Disk Usage:</span>
+                    <span id="disk-usage">Loading...</span>
+                </div>
+                <div class="metric">
+                    <span>System Uptime:</span>
+                    <span id="uptime">Loading...</span>
+                </div>
+            </div>
+
+            <div class="status-card">
+                <h3>🎯 Overall Health Score</h3>
+                <div class="health-score" id="health-score">Loading...</div>
+                <div style="text-align: center;">
+                    <span id="health-status">Checking...</span>
+                </div>
+            </div>
+
+            <div class="status-card">
+                <h3>📊 Service Summary</h3>
+                <div class="metric">
+                    <span>Critical Services:</span>
+                    <span id="critical-services">Loading...</span>
+                </div>
+                <div class="metric">
+                    <span>Total Services:</span>
+                    <span id="total-services">Loading...</span>
+                </div>
+                <div class="metric">
+                    <span>Last Updated:</span>
+                    <span id="last-updated">Loading...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-list">
+            <div class="status-card">
+                <h3>🔥 Critical Services</h3>
+                <div id="critical-services-list">Loading...</div>
+            </div>
+
+            <div class="status-card">
+                <h3>🔧 Additional Services</h3>
+                <div class="additional-services" id="additional-services-list">Loading...</div>
+            </div>
+        </div>
+
+        <button class="refresh-btn" onclick="refreshStatus()">🔄 Refresh Status</button>
+        
+        <div class="timestamp">
+            <p>Dashboard refreshes automatically every 30 seconds</p>
+            <p>Last refresh: <span id="refresh-time">Never</span></p>
+        </div>
+    </div>
+
+    <script>
+        // Critical services configuration
+        const criticalServices = {
+            22: "SSH Server",
+            5432: "PostgreSQL Database", 
+            6102: "AI Brewery Main API",
+            6100: "AI Brewery Analytics",
+            6101: "AI Brewery Validator",
+            6103: "AI Brewery Monitoring",
+            6105: "AI Brewery Enterprise",
+            3004: "GitKraken MCP Server",
+            5003: "Primary Dashboard",
+            4000: "Cryptocurrency API",
+            8002: "Business Intelligence API",
+            8100: "Real-time Data Collector"
+        };
+
+        let statusData = null;
+
+        async function loadStatus() {
+            try {
+                // Execute the Python status script
+                const response = await fetch('/run-status-check');
+                if (!response.ok) {
+                    throw new Error('Failed to run status check');
+                }
+                
+                // Load the generated JSON file
+                const jsonResponse = await fetch('/root/FUNNY_MIRRORS-5/latest_server_status.json');
+                statusData = await jsonResponse.json();
+                
+                updateUI();
+            } catch (error) {
+                console.error('Error loading status:', error);
+                showError();
+            }
+        }
+
+        function updateUI() {
+            if (!statusData) return;
+
+            // Update system health
+            const health = statusData.system_health;
+            document.getElementById('cpu-usage').textContent = `${health.cpu_usage.toFixed(1)}%`;
+            document.getElementById('memory-usage').textContent = `${health.memory_usage.toFixed(1)}% (${health.memory_available} free)`;
+            document.getElementById('disk-usage').textContent = `${health.disk_usage.toFixed(1)}% (${health.disk_free} free)`;
+            document.getElementById('uptime').textContent = health.uptime;
+
+            // Update health score
+            const healthScore = statusData.critical_services.percentage;
+            const healthScoreElement = document.getElementById('health-score');
+            healthScoreElement.textContent = `${healthScore.toFixed(1)}%`;
+            
+            // Set health score color
+            healthScoreElement.className = 'health-score ';
+            if (healthScore >= 95) healthScoreElement.className += 'health-excellent';
+            else if (healthScore >= 85) healthScoreElement.className += 'health-good';
+            else if (healthScore >= 70) healthScoreElement.className += 'health-warning';
+            else healthScoreElement.className += 'health-critical';
+
+            // Update health status
+            const healthStatus = statusData.status === 'healthy' ? '✅ All Systems Operational' : '⚠️ Attention Required';
+            document.getElementById('health-status').textContent = healthStatus;
+
+            // Update service summary
+            document.getElementById('critical-services').textContent = `${statusData.critical_services.healthy}/${statusData.critical_services.total}`;
+            document.getElementById('total-services').textContent = statusData.total_services;
+            document.getElementById('last-updated').textContent = new Date(statusData.timestamp).toLocaleString();
+
+            // Update critical services list
+            const criticalList = document.getElementById('critical-services-list');
+            criticalList.innerHTML = '';
+            
+            Object.entries(criticalServices).forEach(([port, serviceName]) => {
+                const serviceItem = document.createElement('div');
+                serviceItem.className = 'service-item';
+                
+                // Check if service is running (this would need to be determined from the actual status)
+                const isRunning = Math.random() > 0.1; // Placeholder - replace with actual status
+                
+                serviceItem.innerHTML = `
+                    <span class="service-name">Port ${port}: ${serviceName}</span>
+                    <div class="service-status">
+                        <span class="status-indicator ${isRunning ? 'status-running' : 'status-stopped'}"></span>
+                        <span>${isRunning ? 'RUNNING' : 'STOPPED'}</span>
+                    </div>
+                `;
+                
+                criticalList.appendChild(serviceItem);
+            });
+
+            // Update additional services (placeholder)
+            const additionalList = document.getElementById('additional-services-list');
+            additionalList.innerHTML = '<div class="service-item"><span>Additional services detected via lsof scan</span></div>';
+
+            // Update refresh time
+            document.getElementById('refresh-time').textContent = new Date().toLocaleString();
+        }
+
+        function showError() {
+            document.body.innerHTML += '<div style="position: fixed; top: 20px; right: 20px; background: #f44336; color: white; padding: 15px; border-radius: 5px;">Error loading server status</div>';
+        }
+
+        function refreshStatus() {
+            document.getElementById('refresh-time').textContent = 'Refreshing...';
+            // In a real implementation, this would trigger the Python script
+            setTimeout(() => {
+                document.getElementById('refresh-time').textContent = new Date().toLocaleString();
+            }, 1000);
+        }
+
+        // Auto-refresh every 30 seconds
+        setInterval(refreshStatus, 30000);
+
+        // Initialize with mock data for demonstration
+        statusData = {
+            "timestamp": new Date().toISOString(),
+            "system_health": {
+                "cpu_usage": 2.8,
+                "memory_usage": 10.4,
+                "memory_available": "225.2 GB",
+                "disk_usage": 1.6,
+                "disk_free": "1642.4 GB",
+                "uptime": "4d 5h 15m"
+            },
+            "critical_services": {
+                "healthy": 11,
+                "total": 12,
+                "percentage": 91.7
+            },
+            "total_services": 20,
+            "status": "degraded"
+        };
+
+        // Initialize UI
+        updateUI();
+    </script>
+</body>
+</html>

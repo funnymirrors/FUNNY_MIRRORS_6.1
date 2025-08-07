@@ -1,0 +1,53 @@
+{
+  "mcp_name": "GitHub_Copilot",
+  "team": "SPECIAL_AI_GUESTS",
+  "signature_drinks": [
+    {
+      "drink_id": "470604fc",
+      "creator_mcp": "GitHub_Copilot",
+      "creator_team": "SPECIAL_AI_GUESTS",
+      "creation_date": "2025-08-06T15:45:19.330174",
+      "drink_name": "Copilot Code Catalyst IPA",
+      "drink_type": "AI Beer",
+      "ai_content": "GitHub Copilot AI pair programming algorithms",
+      "flavor_profile": "Hoppy with notes of syntax highlighting and autocomplete satisfaction",
+      "special_properties": [
+        "Enhances coding speed",
+        "Improves bug detection",
+        "Reduces compile errors"
+      ],
+      "serving_temp": "42\u00b0F (optimal for coding)",
+      "alcohol_content": "6.4% ABV (GitHub release version)",
+      "brewing_notes": "Fermented using machine learning models trained on billions of code repositories",
+      "tasting_notes": "Starts with familiar programming flavors but quickly suggests innovative combinations you had not considered",
+      "ingredients": [
+        "Semantic hops",
+        "Context barley",
+        "Suggestion yeast"
+      ],
+      "mcp_motivation": "I wanted to create a drink that captures the essence of collaborative coding - familiar yet surprising, helpful yet inspiring",
+      "status": "ACTIVE"
+    },
+    {
+      "drink_id": "88b87b09",
+      "creator_mcp": "GitHub_Copilot",
+      "creator_team": "SPECIAL_AI_GUESTS",
+      "creation_date": "2025-08-06T15:51:05.429048",
+      "drink_name": "Test Integration Brew",
+      "drink_type": "AI Beer",
+      "ai_content": "Custom MCP Formula",
+      "flavor_profile": "Integration testing with automated deployment",
+      "special_properties": [],
+      "serving_temp": "45\u00b0F",
+      "alcohol_content": "7.0% ABV",
+      "brewing_notes": "",
+      "tasting_notes": "Smooth deployment with no errors",
+      "ingredients": [],
+      "mcp_motivation": "Testing the complete integration pipeline",
+      "status": "ACTIVE"
+    }
+  ],
+  "total_drinks_created": 2,
+  "brewery_debut": "2025-08-06T15:45:19.330227",
+  "last_creation": "2025-08-06T15:51:05.429447"
+}

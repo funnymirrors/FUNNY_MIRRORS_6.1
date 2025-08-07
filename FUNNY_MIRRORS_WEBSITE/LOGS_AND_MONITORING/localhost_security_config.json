@@ -1,0 +1,50 @@
+{
+  "timestamp": "2025-07-31T00:11:30.174322",
+  "localhost_security_policy": {
+    "required_services": {
+      "dns_resolver": {
+        "ports": [
+          "53"
+        ],
+        "binding": "127.0.0.53, 127.0.0.54",
+        "security_level": "system_critical",
+        "action": "maintain_localhost_only"
+      },
+      "ssh_server": {
+        "ports": [
+          "22"
+        ],
+        "binding": "all_interfaces",
+        "security_level": "admin_critical",
+        "action": "external_access_required"
+      }
+    },
+    "secured_services": {
+      "postgresql": {
+        "ports": [
+          "5432"
+        ],
+        "binding": "external_only",
+        "security_level": "database_access",
+        "action": "external_binding_preferred"
+      }
+    },
+    "closed_services": {
+      "vscode_server": {
+        "ports": [
+          "38913"
+        ],
+        "binding": "localhost_restricted",
+        "security_level": "development_tool",
+        "action": "close_when_unused"
+      }
+    }
+  },
+  "security_recommendations": [
+    "Keep DNS resolver on localhost for security",
+    "Ensure SSH is available for administration",
+    "Configure PostgreSQL for external access only",
+    "Close development tools when not in use",
+    "Monitor for unexpected localhost bindings"
+  ]
+}

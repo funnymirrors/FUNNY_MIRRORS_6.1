@@ -1,0 +1,15 @@
+nohup: ignoring input
+🚀 FUNNY MIRRORS CUSTOMER PORTAL - Starting on Development Port 7000
+💰 Ready for immediate revenue generation!
+🌐 Access: http://173.234.25.130:7000/
+ * Serving Flask app 'customer_portal_service'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:7000
+ * Running on http://173.234.25.130:7000
+Press CTRL+C to quit
+173.234.25.130 - - [07/Aug/2025 02:30:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2025 02:31:09] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [07/Aug/2025 02:31:09] "GET /favicon.ico HTTP/1.1" 404 -
+173.234.25.130 - - [07/Aug/2025 02:31:24] "GET / HTTP/1.1" 200 -

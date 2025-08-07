@@ -1,0 +1,5 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/root/FUNNY_MIRRORS-5/crypto_revenue_services.py", line 32, in <module>
+    from PIL import Image
+ModuleNotFoundError: No module named 'PIL'

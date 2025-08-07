@@ -1,0 +1,10 @@
+=== LOCALHOST SECURITY REPORT ===
+Generated: Thu Jul 31 00:11:43 UTC 2025
+
+LOCALHOST SERVICES:
+systemd-r   1600 systemd-resolve   15u  IPv4   58454      0t0  TCP 127.0.0.53:53 (LISTEN)
+systemd-r   1600 systemd-resolve   17u  IPv4   58456      0t0  TCP 127.0.0.54:53 (LISTEN)
+code-488a 462809            root    9u  IPv4 1006306      0t0  TCP 127.0.0.1:38913 (LISTEN)
+
+EXTERNAL SERVICES:
+Total external services: 50
